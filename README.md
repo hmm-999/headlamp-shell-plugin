@@ -110,6 +110,16 @@ build verifies the release zip's SHA-256. linux/amd64 only.
 docker build --platform linux/amd64 -t <registry>/headlamp-terminal:<tag> image/
 ```
 
+## Releases
+
+[.github/workflows/build.yml](.github/workflows/build.yml) checks every push
+and pull request. Pushing a tag `vX.Y.Z` that matches `package.json` also:
+
+- publishes `headlamp-terminal-plugin-X.Y.Z.tar.gz` and its `.sha256` as a
+  GitHub release;
+- pushes the terminal image as
+  `ghcr.io/hmm-999/headlamp-shell-terminal:vX.Y.Z`.
+
 ## Installing the plugin
 
 `npm run package` writes `headlamp-terminal-plugin-<version>.tar.gz`, with a
