@@ -3,3 +3,4 @@ dist/
 *.tgz
 .eslintcache
 storybook-static/
+*.tar.gz

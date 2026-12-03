@@ -1,7 +1,7 @@
 {
   "name": "headlamp-terminal-plugin",
   "version": "0.1.0",
-  "description": "Your Headlamp plugin",
+  "description": "Persistent shells in the cluster, where kubectl signs in to the identity provider by itself",
   "scripts": {
     "start": "headlamp-plugin start",
     "build": "headlamp-plugin build",
