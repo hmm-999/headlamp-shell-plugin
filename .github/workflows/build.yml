@@ -48,6 +48,7 @@ jobs:
       - run: npm ci
       - name: Package the plugin
         run: |
+          npm run build
           npm run package
           tarball="$(ls ./*.tar.gz)"
           sha256sum "${tarball##*/}" > "${tarball##*/}.sha256"
